@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css"/>
+    <meta charset="UTF-8">
+    <title>Page title</title>
+</head>
+<body>
+    <div class="calculator_container">
+    <div class="calculator">
+        <div class="input_container">
+            <input class="input"/>
+            <p id="output"></p>
+        </div>
+        <div class="button_container">
+            <button class="button" id="button1" onclick="
+            find=' ';
+            document.querySelector('.input').value=' ';
+           document.querySelector('#output').innerText=' '; ">C</button>
+            <button class="button"  id="button2" onclick="find+='1'; document.querySelector('.input').value=find;">1</button>
+            <button class="button"  id="button3" onclick="find+='2'; document.querySelector('.input').value=find;">2</button>
+            <button class="button"  id="button4" onclick="find+='+'; document.querySelector('.input').value=find;">+</button>
+            <button class="button"  id="button5" onclick="find+='3'; document.querySelector('.input').value=find;">3</button>
+            <button class="button" id="button6" onclick="find+='4'; document.querySelector('.input').value=find;">4</button>
+            <button class="button" id="button7" onclick="find+='-'; document.querySelector('.input').value=find;">-</button>
+            <button class="button"  id="button8" onclick="find+='5'; document.querySelector('.input').value=find;">5</button>
+            <button class="button"  id="button9" onclick="find+='6'; document.querySelector('.input').value=find;">6</button>
+            <button class="button" id="button10" onclick="find+='*'; document.querySelector('.input').value=find;">*</button>
+            <button class="button"  id="button11" onclick="find+='7'; document.querySelector('.input').value=find;">7</button>
+            <button class="button"  id="button12" onclick="find+='8'; document.querySelector('.input').value=find;">8</button>
+            <button class="button"  id="button13" onclick="find+='/'; document.querySelector('.input').value=find;">/</button>
+            <button class="button"  id="button14" onclick="document.querySelector('#output').innerText=eval(find);">=</button>
+            <button class="button"  id="button15" onclick="find+='9'; document.querySelector('.input').value=find;">9</button>
+            <button class="button"  id="button16" onclick="find+='0'; document.querySelector('.input').value=find;">0</button>
+            <button class="button"  id="button17" onclick="find+='.'; document.querySelector('.input').value=find;">.</button>
+        </div>
+    </div>
+    </div>
+    <script>
+        let find=' ';
+        console.log(find);
+    </script>
+</body>
+</html>
